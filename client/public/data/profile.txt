@@ -1,0 +1,54 @@
+NAME
+Deepak
+
+TITLE
+Full Stack MERN Developer
+
+TAGLINE
+Crafting Dynamic Web Experiences
+
+CONTACT
+Phone: +91 7993159382
+Email: mallamdeepak7@gmail.com
+LinkedIn: https://linkedin.com/in/mallam-deepak
+Address: Sullurpet, Andhra Pradesh, 524121
+
+ABOUT
+B.Tech CSE student (Expected 2026) and Full Stack MERN Developer focused on building user-friendly web apps. Hands-on internship experience in AWS fundamentals and Natural Language Processing, with strong interest in cloud, AI, and scalable web development.
+
+HIGHLIGHTS
+- B.Tech in Computer Science & Engineering — Expected 2026 (CGPA: 8.5/10)
+- AWS Cloud Fundamentals Intern — JobPrep (2 months)
+- NLP Intern — Pantech E-Learning Pvt. Ltd. (2 months)
+
+EDUCATION
+- Annamacharya Institute of Technology & Sciences, Rajampet
+  Bachelor of Technology, Computer Science & Engineering
+  Expected 2026 | CGPA: 8.5/10
+
+EXPERIENCE
+- JobPrep — AWS Cloud Fundamentals Intern (2-Month Internship)
+  * Gained practical experience with core AWS services, including EC2, S3, and Lambda, to understand cloud infrastructure.
+  * Studied and applied cloud deployment strategies, focusing on scalability and architectural best practices.
+  * Utilized the AWS console for real-time problem-solving and troubleshooting of cloud-based applications.
+
+- Pantech E-Learning Pvt. Ltd. — Natural Language Processing Intern (2-Month Internship)
+  * Executed real-world NLP tasks such as sentiment analysis, tokenization, and text preprocessing on diverse datasets.
+  * Developed and trained basic NLP models, contributing to mini-projects centered on language processing.
+  * Acquired a solid understanding of data handling, feature engineering, and model evaluation techniques.
+
+CERTIFICATES
+- Google Cloud: Google Cloud Computing Fundamentals; Preparing Data for ML APIs on Google Cloud (Skill Badge)
+- Linux Foundation: Introduction to Node.js
+- Sololearn: Java (Intermediate & Introduction); Game Development with JavaScript; Angular Basics; Introduction to C#
+
+WORKSHOPS & WEBINARS
+- Machine Learning Workshop: Explored supervised and unsupervised learning algorithms, model evaluation techniques, and practical applications.
+- Data Science Workshop: Focused on data cleaning, feature engineering, data visualization, and building basic models using Python libraries.
+- Generative AI Seminar: Investigated the application of models like GANs and transformers for image generation and text synthesis.
+
+ACTIVITIES & INTERESTS
+- Exploring new technologies and programming languages.
+- Web development and designing user-friendly interfaces.
+- Reading tech blogs on AI & Cloud Computing.
+- Playing strategy-based games.

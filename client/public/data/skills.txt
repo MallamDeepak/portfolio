@@ -1,0 +1,22 @@
+SKILLS
+
+Programming:
+- Java
+- Python
+- C++
+- JavaScript
+- C
+
+Web Development:
+- HTML
+- CSS
+- MERN Stack (MongoDB, Express.js, React, Node.js)
+
+Cloud Platforms:
+- Google Cloud Platform (GCP)
+- Amazon Web Services (AWS)
+
+Concepts:
+- Data Structures
+- System Optimization
+- Validation Systems

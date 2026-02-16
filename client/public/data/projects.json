@@ -1,0 +1,35 @@
+[
+  {
+    "id": "1",
+    "slug": "nyaya-legal-assistant",
+    "title": "NYAYA – Multilingual AI Legal Assistant",
+    "description": "Developed a RAG system using Llama 3.1 and LaBSE embeddings, achieving 90% accurate retrieval for IPC/CrPC data. Conducted extensive legal document research to design microservices for FIR analysis and contract risk detection. Integrated OCR and NLP processing to automate incident reporting, reducing manual review time by 40%.",
+    "tech": [
+      "Llama 3.1",
+      "LaBSE",
+      "RAG",
+      "NLP",
+      "OCR",
+      "Python"
+    ],
+    "github": "https://github.com/MallamDeepak/legal-assistant",
+    "demo": "",
+    "screenshots": []
+  },
+  {
+    "id": "2",
+    "slug": "ai-resume-builder",
+    "title": "AI-Resume Builder",
+    "description": "Engineered a full-stack MERN application utilizing Gemini AI APIs for dynamic content optimization. Implemented secure JWT authentication and a responsive UI, enhancing user accessibility across devices. Optimized backend architecture with MongoDB indexing, improving search query speeds by 25%.",
+    "tech": [
+      "MERN Stack",
+      "Gemini AI",
+      "JWT",
+      "MongoDB Indexing",
+      "React"
+    ],
+    "github": "https://github.com/MallamDeepak/AI-Resume-Builder",
+    "demo": "",
+    "screenshots": []
+  }
+]

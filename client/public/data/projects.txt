@@ -1,0 +1,13 @@
+PROJECTS
+
+1) Personal Portfolio (personal-portfolio)
+Description: A modern portfolio built with React and Node.js.
+Tech: React, Node.js, Express, MongoDB
+GitHub: https://github.com/yourusername/portfolio
+Demo: https://your-portfolio-demo.example.com
+
+2) Todo App (todo-app)
+Description: A full-stack todo app with authentication.
+Tech: React, Express, MongoDB
+GitHub: https://github.com/yourusername/todo-app
+Demo: (not provided)

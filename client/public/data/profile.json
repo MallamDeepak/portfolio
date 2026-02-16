@@ -1,0 +1,76 @@
+{
+  "name": "Deepak",
+  "title": "Full Stack MERN Developer",
+  "tagline": "Crafting Dynamic Web Experiences",
+  "profileImage": "images/profile.jpg",
+  "contact": {
+    "email": "mallamdeepak7@gmail.com",
+    "phone": "+91 7993159382",
+    "linkedin": "https://linkedin.com/in/mallam-deepak",
+    "github": "https://github.com/mallam-deepak",
+    "address": "Sullurpet, Andhra Pradesh, 524121"
+  },
+  "about": "Passionate B.Tech Computer Science student and Full Stack MERN Developer with a knack for building scalable, high-performance web applications. With hands-on experience in AWS Cloud Infrastructure and Natural Language Processing, I bridge the gap between creative frontend design and robust backend logic. I am dedicated to continuous learning and am currently exploring the intersection of AI and Cloud technologies to create more intelligent user experiences.",
+  "highlights": [
+    "B.Tech in Computer Science & Engineering — Expected 2026 (CGPA: 8.5/10)",
+    "AWS Cloud Fundamentals Intern — JobPrep (2 months)",
+    "NLP Intern — Pantech E-Learning Pvt. Ltd. (2 months)"
+  ],
+  "education": [
+    {
+      "institution": "Annamacharya Institute of Technology & Sciences",
+      "location": "Rajampet",
+      "degree": "Bachelor of Technology",
+      "field": "Computer Science & Engineering",
+      "graduation": "Expected 2026",
+      "cgpa": "8.5/10"
+    }
+  ],
+  "experience": [
+    {
+      "company": "UpToSkills",
+      "role": "MERN Full Stack Intern",
+      "duration": "Dec 2025 – Feb 2026",
+      "bullets": [
+        "Collaborated with cross-functional teams to deploy 3 web modules, ensuring seamless API integration.",
+        "Resolved 50+ critical debugging tickets, improving production environment stability by 15%."
+      ]
+    },
+    {
+      "company": "JobPrep",
+      "role": "AWS Cloud Fundamentals Intern",
+      "duration": "2-Month Internship",
+      "bullets": [
+        "Gained practical experience with core AWS services, including EC2, S3, and Lambda, to understand cloud infrastructure.",
+        "Studied and applied cloud deployment strategies, focusing on scalability and architectural best practices.",
+        "Utilized the AWS console for real-time problem-solving and troubleshooting of cloud-based applications."
+      ]
+    },
+    {
+      "company": "Pantech E-Learning Pvt. Ltd.",
+      "role": "Natural Language Processing Intern",
+      "duration": "2-Month Internship",
+      "bullets": [
+        "Executed real-world NLP tasks such as sentiment analysis, tokenization, and text preprocessing on diverse datasets.",
+        "Developed and trained basic NLP models, contributing to mini-projects centered on language processing.",
+        "Acquired a solid understanding of data handling, feature engineering, and model evaluation techniques."
+      ]
+    }
+  ],
+  "certifications": [
+    "Google Cloud: Google Cloud Computing Fundamentals; Preparing Data for ML APIs on Google Cloud (Skill Badge)",
+    "Linux Foundation: Introduction to Node.js",
+    "Sololearn: Java (Intermediate & Introduction); Game Development with JavaScript; Angular Basics; Introduction to C#"
+  ],
+  "workshops": [
+    "Machine Learning Workshop: Explored supervised and unsupervised learning algorithms, model evaluation techniques, and practical applications.",
+    "Data Science Workshop: Focused on data cleaning, feature engineering, data visualization, and building basic models using Python libraries.",
+    "Generative AI Seminar: Investigated the application of models like GANs and transformers for image generation and text synthesis."
+  ],
+  "interests": [
+    "Exploring new technologies and programming languages.",
+    "Web development and designing user-friendly interfaces.",
+    "Reading tech blogs on AI & Cloud Computing.",
+    "Playing strategy-based games."
+  ]
+}

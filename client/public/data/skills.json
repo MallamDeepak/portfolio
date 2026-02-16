@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Java",
+    "level": 85
+  },
+  {
+    "name": "Python",
+    "level": 90
+  },
+  {
+    "name": "C++",
+    "level": 80
+  },
+  {
+    "name": "JavaScript",
+    "level": 90
+  },
+  {
+    "name": "C",
+    "level": 75
+  },
+  {
+    "name": "HTML",
+    "level": 95
+  },
+  {
+    "name": "CSS",
+    "level": 90
+  },
+  {
+    "name": "MERN Stack (MongoDB, Express.js, React, Node.js)",
+    "level": 88
+  },
+  {
+    "name": "Google Cloud Platform (GCP)",
+    "level": 70
+  },
+  {
+    "name": "Amazon Web Services (AWS)",
+    "level": 75
+  },
+  {
+    "name": "Data Structures",
+    "level": 85
+  },
+  {
+    "name": "System Optimization",
+    "level": 70
+  }
+]
